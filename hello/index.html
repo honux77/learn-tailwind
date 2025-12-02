@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Tailwind 연습</title>
+</head>
+
+<body class="p-6 bg-gray-100">
+
+    <h1 class="text-3xl font-bold mb-4">Hello Tailwind!</h1>
+
+    <div class="p-4 bg-white rounded-lg shadow">
+        Tailwind 연습 시작하기 🎉
+    </div>
+
+    <div class="m-4 p-4 bg-blue-200">
+        1. margin 1rem / padding 1rem
+    </div>
+
+    <p class="text-lg font-semibold text-gray-700">
+        2. 텍스트 스타일 적용하기 (폰트 크기, 굵기, 색상)
+    </p>
+
+    <div class="flex gap-4">
+        <div class="p-4 bg-red-300">A</div>
+        <div class="p-4 bg-green-300">B</div>
+        <div class="p-4 bg-blue-300">C</div>
+    </div>
+
+    <div class="grid grid-cols-3 gap-2 mt-4">
+        <div class="bg-gray-200 p-2">1</div>
+        <div class="bg-gray-200 p-2">2</div>
+        <div class="bg-gray-200 p-2">3</div>
+    </div>
+    <button class="px-4 py-2 bg-blue-600 text-white rounded-md
+         hover:bg-blue-700 active:scale-95 transition">
+        버튼
+    </button>
+
+    <p class="text-sm md:text-base lg:text-2xl">
+        화면 크기에 따라 변화하는 텍스트
+    </p>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+  <div class="bg-purple-200 p-4">1</div>
+  <div class="bg-purple-200 p-4">2</div>
+  <div class="bg-purple-200 p-4">3</div>
+  <div class="bg-purple-200 p-4">4</div>
+</div>
+
+<div class="max-w-sm p-4 bg-white rounded-xl shadow">
+  <img class="rounded-lg mb-3" src="https://picsum.photos/400" />
+  <h2 class="text-xl font-bold mb-2">카드 제목</h2>
+  <p class="text-gray-600 mb-3">카드 내용입니다.</p>
+  <button class="bg-blue-500 text-white px-3 py-1.5 rounded-md hover:bg-blue-600">
+    더보기
+  </button>
+</div>
+
+<nav class="flex justify-between bg-gray-800 text-white p-4">
+  <div class="font-bold">Logo</div>
+  <div class="flex gap-4">
+    <a class="hover:text-gray-300">Home</a>
+    <a class="hover:text-gray-300">About</a>
+    <a class="hover:text-gray-300">Contact</a>
+  </div>
+</nav>
+
+</body>
+
+</html>
